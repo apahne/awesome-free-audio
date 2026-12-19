@@ -62,17 +62,23 @@ If you want your favorite software added here, please create a ticket or open a 
 
 * [Valhalla Super Massive](https://valhalladsp.com/shop/reverb/valhalla-supermassive/) - a delay and reverb plugin
 
+* [SynapseKits Reverb](https://synapsekits.com/plugins/synapse-reverb) - algorithmic stereo reverb with modulated tails, early reflections, 3-band decay, ducking, and freeze (Windows & macOS; VST3, AU, CLAP)
+
 
 
 ## Distorsion
 
 * [Fire](https://github.com/jerryuhoo/Fire) - multiband distorsion
 
+* [SynapseKits Bleed](https://synapsekits.com/plugins/synapse-bleed) - distortion and saturation for 808s, vocals, and drums with a Keep Lows control to preserve clean sub-bass (Windows & macOS; VST3, AU, CLAP)
+
 
 
 ## EQ
 
 * [TDR Nova](https://www.tokyodawn.net/tdr-nova/#) - Tokyo Dawn's 4-band dynamic EQ
+
+* [SynapseKits EQ](https://synapsekits.com/plugins/synapse-eq) - 7-band parametric EQ with per-band Mid/Side, dynamic bands, band Listen, and linear-phase mode (Windows & macOS; VST3, AU, CLAP)
 
 
 
@@ -82,11 +88,17 @@ If you want your favorite software added here, please create a ticket or open a 
 
 * [MFreeFXBundle](https://www.meldaproduction.com/MFreeFXBundle) - MeldaProduction's free bundle of 37 various effects
 
+* [SynapseKits Atmosphere](https://synapsekits.com/plugins/synapse-atmosphere) - dynamic high-frequency exciter with Presence, Air, Smooth de-harshing, Mid/Side, and Delta monitoring (Windows & macOS; VST3, AU, CLAP)
+
+* [SynapseKits Tune](https://synapsekits.com/plugins/synapse-tune) - real-time vocal pitch correction with key detector, formant shift, MIDI input, and low-latency mode (Windows & macOS; VST3, AU, CLAP)
+
 
 
 ## Stereo Effects
 
  * [XPander](https://webshop.oz-soft.com/en/content/25-xpander) - OzSoft's stereo widener
+
+* [SynapseKits Stereo Imager](https://synapsekits.com/plugins/synapse-stereo-imager) - stereo width and Mid/Side shaping utility with Mono Lows crossover and a live vectorscope (Windows & macOS; VST3, AU, CLAP)
 
 
 
